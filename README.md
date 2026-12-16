@@ -73,24 +73,21 @@ Created a REST API with these routes:
 - Added README.md and `.gitignore`.
 - Organized the project files and folders.
 
-## Repository Structure
-Experiments:
-•⁠  ⁠⁠ exp1/ ⁠ – Experiment 1
-•⁠  ⁠⁠ exp2)/ ⁠ – Experiment 2
-•⁠  ⁠⁠ exp3/ ⁠ – Experiment 3
-•⁠  ⁠⁠ exp4/ ⁠ – Experiment 4
-•⁠  ⁠⁠ exp5 ⁠ – Experiment 5
-•⁠  ⁠⁠ exp6/ ⁠ – Experiment 6
-•⁠  ⁠⁠ exp7+8/ ⁠ – Experiments 7 and 8
-•⁠  ⁠⁠ exp9(assignment4)/ ⁠ – Experiment 9
-•⁠  ⁠⁠ README.md ⁠ – Project documentation
-•⁠  ⁠⁠ .gitignore ⁠ – Files excluded from Git tracking
+### Experiments
+- `exp1/` – Experiment 1
+- `exp2/` – Experiment 2
+- `exp3/` – Experiment 3
+- `exp4/` – Experiment 4
+- `exp5/` – Experiment 5
+- `exp6/` – Experiment 6
+- `exp7+8/` – Experiments 7 and 8
+- `exp9(assignment4)/` – Experiment 9
 
-Assignments:
-•⁠ Assignment1 -Assignmet1
-•⁠ Assignment2 -Assignment2
-•⁠ Assignment3 -Assignment3
-•⁠ exp9(assignment4)-Assignment4
+### Assignments
+- `Assignment1/` – Assignment 1
+- `Assignment2/` – Assignment 2
+- `Assignment3/` – Assignment 3
+- `exp9(assignment4)/` – Assignment 4
 
 
 
