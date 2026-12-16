@@ -82,7 +82,7 @@ Created a REST API with these routes:
 •⁠  ⁠⁠ exp5 ⁠ – Experiment 5
 •⁠  ⁠⁠ exp6/ ⁠ – Experiment 6
 •⁠  ⁠⁠ exp7+8/ ⁠ – Experiments 7 and 8
-•⁠  ⁠⁠ exp9/ ⁠ – Experiment 9
+•⁠  ⁠⁠ exp9(assignment3)/ ⁠ – Experiment 9
 •⁠  ⁠⁠ README.md ⁠ – Project documentation
 •⁠  ⁠⁠ .gitignore ⁠ – Files excluded from Git tracking
 
